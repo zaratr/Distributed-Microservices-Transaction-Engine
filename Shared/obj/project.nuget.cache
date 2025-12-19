@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "NRyAhqoVFeV6WmT23R6T0EpB9OX8Ch+eQupDmR5jsjXMIt29sB0c7qX9hFDs6hlHUJ4H3sYlLTjPRbgufBNdfg==",
+  "success": true,
+  "projectFilePath": "/home/m2-1nvme/Projects/Distributed-Microservices-Transaction-Engine/Shared/Shared.csproj",
+  "expectedPackageFiles": [
+    "/home/m2-1nvme/.nuget/packages/rabbitmq.client/6.8.1/rabbitmq.client.6.8.1.nupkg.sha512",
+    "/home/m2-1nvme/.nuget/packages/system.memory/4.5.5/system.memory.4.5.5.nupkg.sha512",
+    "/home/m2-1nvme/.nuget/packages/system.threading.channels/7.0.0/system.threading.channels.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
